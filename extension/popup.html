@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Phishing Detection Guard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>Phishing Guard</h1>
+      <p>Manifest V3 • Zero-Day URL &amp; DOM Defense</p>
+    </div>
+    <label class="toggle">
+      <input type="checkbox" id="protection-toggle" checked />
+      <span>Active</span>
+    </label>
+  </header>
+
+  <main class="content">
+    <div id="status-card" class="card">
+      <div class="verdict-row">
+        <span id="verdict-badge" class="badge neutral">SCANNING</span>
+        <span id="latency-badge" class="chip">-- ms</span>
+      </div>
+      <div id="tab-url" class="url-box">Inspecting active tab...</div>
+      <div class="meter-row">
+        <span>Phishing Probability</span>
+        <strong id="prob-value">0.0%</strong>
+      </div>
+      <div class="meter-track">
+        <div id="prob-fill" class="meter-fill"></div>
+      </div>
+      <div class="meta-line">
+        <span id="engine-name">Engine: --</span>
+        <span id="risk-label">Risk: --</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Multi-Signal Analysis</h2>
+      <div id="signals-container" class="signals"></div>
+    </div>
+
+    <button id="rescan-btn" class="btn-rescan" type="button">Re-scan Active Page</button>
+  </main>
+
+  <footer class="footer">
+    Ashwith A • Sudeep Kumar • CH S Prasad • Bhiram Uday Kiran Reddy
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-detection-chrome-extension"
+version = "1.0.0"
+description = "Chrome Manifest V3 Phishing Detection Extension + Scikit-Learn ML Backend"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Ashwith A, Sudeep Kumar, CH S Prasad, Bhiram Uday Kiran Reddy" }
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backend*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
